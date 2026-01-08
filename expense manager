@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Free Website | Never Expires</title>
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(90deg, #4b6cb7 0%, #182848 100%);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 3rem 1rem;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin: 2rem 0;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+        }
+
+        .highlight {
+            color: #4b6cb7;
+            font-weight: bold;
+            background: #f0f5ff;
+            padding: 0.2rem 0.5rem;
+            border-radius: 5px;
+        }
+
+        /* Features Section */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+            text-align: center;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        /* How-to Section */
+        .instructions {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 3rem 0;
+        }
+
+        .instructions h2 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .step {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid #4b6cb7;
+        }
+
+        .step-number {
+            display: inline-block;
+            background: #4b6cb7;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 30px;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        /* Call to Action */
+        .cta {
+            text-align: center;
+            padding: 3rem 2rem;
+            background: linear-gradient(135deg, #4b6cb7 0%, #182848 100%);
+            color: white;
+            border-radius: 15px;
+            margin: 3rem 0;
+        }
+
+        .cta h2 {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .site-url {
+            background: white;
+            color: #333;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            display: inline-block;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin: 1.5rem 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .button {
+            display: inline-block;
+            background: #ffd700;
+            color: #333;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-top: 1rem;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .button:hover {
+            background: #ffed4e;
+            transform: scale(1.05);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #2c3e50;
+            color: white;
+            margin-top: 3rem;
+        }
+
+        .site-info {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .tech-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.1);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            margin: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .container {
+                padding: 1rem;
+            }
+            
+            .site-url {
+                font-size: 1.2rem;
+                padding: 0.8rem 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">🌐 FREE SITE</div>
+            <p class="tagline">A completely free website that never expires. No ads, no fees, forever.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>Your <span class="highlight">100% Free</span> Website is Ready!</h1>
+            <p>This website is hosted on GitHub Pages and will remain online forever. No subscriptions, no hidden costs, no expiration date. You have complete control over your content.</p>
+            
+            <div class="site-url">
+                https://expensemanager.github.io
+            </div>
+            
+            <button class="button" onclick="showMessage()">
+                🎉 Click to Celebrate!
+            </button>
+        </section>
+
+        <!-- Features -->
+        <section>
+            <h2 style="text-align: center; color: #2c3e50; margin-bottom: 2rem;">✨ Why This Rocks</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">💯</div>
+                    <h3>Completely Free</h3>
+                    <p>No hosting fees, no domain costs, no hidden charges. This site costs $0 forever.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Blazing Fast</h3>
+                    <p>Hosted on GitHub's global CDN for instant loading worldwide.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Secure HTTPS</h3>
+                    <p>Automatic SSL certificate for secure browsing. The padlock is always on.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- How-to Instructions -->
+        <section class="instructions">
+            <h2>📝 How to Edit Your Website</h2>
+            <div class="steps">
+                <div class="step">
+                    <span class="step-number">1</span>
+                    <strong>Go to GitHub</strong>
+                    <p>Visit github.com/DisasR/expensemanager.github.io</p>
+                </div>
+                
+                <div class="step">
+                    <span class="step-number">2</span>
+                    <strong>Find index.html</strong>
+                    <p>Click on the index.html file in your repository</p>
+                </div>
+                
+                <div class="step">
+                    <span class="step-number">3</span>
+                    <strong>Edit Content</strong>
+                    <p>Click the pencil icon ✏️ to edit the file</p>
+                </div>
+                
+                <div class="step">
+                    <span class="step-number">4</span>
+                    <strong>Save Changes</strong>
+                    <p>Click "Commit changes" - your site updates in 1 minute!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta">
+            <h2>Your Website is Live! 🚀</h2>
+            <p style="font-size: 1.2rem; opacity: 0.9; max-width: 800px; margin: 0 auto 2rem;">
+                Visit your site now and share it with the world. It's permanently online!
+            </p>
+            
+            <a href="https://expensemanager.github.io" class="button" target="_blank">
+                🌐 Visit My Website
+            </a>
+            
+            <p style="margin-top: 2rem; opacity: 0.8;">
+                Can't see it yet? Wait 2 minutes for GitHub to deploy, then refresh.
+            </p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="site-info">
+                🚀 Powered by GitHub Pages | ⚡ Always Free | 🔒 Secure HTTPS
+            </div>
+            
+            <div style="margin: 1.5rem 0;">
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3</span>
+                <span class="tech-badge">GitHub Pages</span>
+                <span class="tech-badge">Free Hosting</span>
+            </div>
+            
+            <p style="opacity: 0.7; font-size: 0.9rem;">
+                This website will never expire. Edit anytime at: github.com/DisasR/expensemanager.github.io
+            </p>
+            
+            <p style="margin-top: 1rem; opacity: 0.6; font-size: 0.8rem;">
+                Created with ❤️ | Updates instantly when you edit | No backend required
+            </p>
+        </div>
+    </footer>
+
+    <!-- Simple JavaScript -->
+    <script>
+        function showMessage() {
+            alert("🎊 Congratulations! Your free website is ready!\n\nVisit: https://expensemanager.github.io\n\nYou can edit this page anytime on GitHub!");
+        }
+        
+        // Auto-update year in footer
+        document.addEventListener('DOMContentLoaded', function() {
+            const year = new Date().getFullYear();
+            const yearElement = document.createElement('p');
+            yearElement.style.opacity = '0.6';
+            yearElement.style.marginTop = '1rem';
+            yearElement.textContent = `© ${year} - Free Forever Website`;
+            document.querySelector('footer .container').appendChild(yearElement);
+        });
+    </script>
+</body>
+</html>
